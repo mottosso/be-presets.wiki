@@ -2,8 +2,8 @@
 
 presets for be, the minimal asset management system powered by the command-line.
 
-- [[Home]]
-- [[Submit a new preset|Submit]]
+- [[home]]
+- [[submit a new preset|submit]]
 
 <br>
 <br>
