@@ -2,5 +2,5 @@
 
 **Table of contents**
 
-- [[Home]]
-- [[Submit]]
+- [[home]]
+- [[submit]]
