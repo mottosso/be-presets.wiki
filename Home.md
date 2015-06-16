@@ -9,7 +9,7 @@ presets for be, the minimal asset management system powered by the command-line.
 <br>
 <br>
 
-### Anatomy of a preset
+### anatomy of a preset
 
 A preset consists of one of more `be` configuration files, primarily `templates.yaml` and `inventory.yaml`.
 
