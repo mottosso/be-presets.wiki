@@ -12,4 +12,6 @@ This allows you to quickly try out your friends preset, or to test a preset of y
 
 ### warning
 
-Keep in mind that this is not recommended and should be kept for testing of your own presets, or from people you trust. You can't be sure what kind of [aliases](https://github.com/mottosso/be/wiki/integration#alias) an unknown user may include, it may very well be of malicious intent.
+Keep in mind that this is not recommended and should be kept strictly to testing amongst friends you trust. You can't be sure what kind of [aliases](https://github.com/mottosso/be/wiki/integration#alias) an unknown user may include, it may very well be of malicious intent.
+
+**remember: `be` aliases take precedence over system-level commands**
