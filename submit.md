@@ -71,3 +71,21 @@ Your preset, once merged, will then be available via `be`.
 ```bash
 $ be new mypreset
 ```
+
+**presets.json example**
+
+```json
+{
+    "schema_version": "0.1.0",
+    "presets": [
+        {
+            "name": "ad",
+            "repository": "mottosso/be-ad"
+        },
+        {
+            "name": "mypreset",
+            "repository": "myuser/be-mypreset"
+        }
+   ]
+}
+```
