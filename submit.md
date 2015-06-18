@@ -47,7 +47,7 @@ Unless specified, `be` will include the default files listed above. If you would
     "contents": [
         "inventory.yaml",
         "mydatafile.bin",
-        "custom_directory",
+        "custom_directory"
     ]
 }
 ```
