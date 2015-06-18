@@ -58,30 +58,6 @@ Just keep in mind that these files will occupy the root of any newly created pro
 <br>
 <br>
 
-### create package.json
-
-Every `be` preset must contain a `package.json` of at minimum two keys.
-
-```json
-{
-    "schema_version" : "0.1.0",
-    "type" : "bepreset"
-}
-```
-
-These are optional.
-
-```json
-{
-    "details": "https://github.com/mottosso/be-helloworld",
-    "author": "Marcus Ottosson"
-}
-```
-
-<br>
-<br>
-<br>
-
 ### submit a preset
 
 Presets are registered as their username/repo combination, e.g. `mottosso/be-ad`.
