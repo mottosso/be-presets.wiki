@@ -27,6 +27,12 @@ Here are the supported files that may be part of any preset.
 - environment.yaml: Per-project environment variables
 ```
 
+<br>
+<br>
+<br>
+
+### preset metadata
+
 In addition, all presets must contain a `package.json` with metadata about the preset, primarily it's "type" and "schema" version (don't worry, you can just copy the example below), but also which specific files to include from this preset when creating a new project.
 
 **package.json example**
@@ -38,7 +44,13 @@ In addition, all presets must contain a `package.json` with metadata about the p
 }
 ```
 
-Unless specified, `be` will include the default files listed above. If you would rather exclude certain files, or include other dependent files such as aliases or scripts, you can add them to the "contents" portion of `package.json`.
+<br>
+<br>
+<br>
+
+### preset contents
+
+Unless specified, `be` will include the default files listed under [anatomy of a preset](#anatomy-of-a-preset). You can specify the exact contents of a preset via the `contents` key of your `package.json`.
 
 ```json
 {
@@ -52,7 +64,7 @@ Unless specified, `be` will include the default files listed above. If you would
 }
 ```
 
-Just keep in mind that these files will occupy the root of any newly created project and may interfere with the.. "preferred level of cleanliness" for anyone using your preset if you end up having too many files with too many odd names.
+This allows your to include additional files with a preset, such as [[fixtures]] or even getting-started material such as images, 3d models or sound.
 
 <br>
 <br>
