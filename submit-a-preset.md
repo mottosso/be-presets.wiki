@@ -4,33 +4,6 @@ This page covers how you can submit a new preset for `be` for everyone to enjoy.
 <br>
 <br>
 
-### license
-
-All `be` packages must be licensed under CC0 1.0 Universal - that is, under the public domain. You can pick this license when you create a new repository on GitHub, or create the file yourself containing [this](https://creativecommons.org/publicdomain/zero/1.0/legalcode) and store it as `LICENSE` at the root of your repository.
-
-- [Read more about CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
-
-<br>
-<br>
-<br>
-
-### anatomy of a preset
-
-A preset consists of one of more `be` configuration files, primarily `templates.yaml` and `inventory.yaml`.
-
-Here are the supported files that may be part of any preset.
-
-```yaml
-- be.yaml: Per-project configuration for `be`
-- inventory.yaml: Full project inventory
-- templates.yaml: Templates for items in inventory
-- environment.yaml: Per-project environment variables
-```
-
-<br>
-<br>
-<br>
-
 ### preset metadata
 
 In addition, all presets must contain a `package.json` with metadata about the preset, primarily it's "type" and "schema" version (don't worry, you can just copy the example below), but also which specific files to include from this preset when creating a new project.
