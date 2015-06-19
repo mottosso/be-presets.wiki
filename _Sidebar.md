@@ -5,5 +5,5 @@
 - [[home]]
 - [[create a preset]]
 - [[submit a preset]]
-- [[fixtures]]
 - [[unverified presets]]
+- [[fixtures]]
