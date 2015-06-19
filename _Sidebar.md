@@ -3,6 +3,7 @@
 **table of contents**
 
 - [[home]]
-- [[submit]]
+- [[create a preset]]
+- [[submit a preset]]
 - [[fixtures]]
 - [[unverified presets]]
