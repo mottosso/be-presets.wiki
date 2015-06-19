@@ -2,5 +2,5 @@
 
 presets for be, the minimal asset management system powered by the command-line.
 
-- [[home]]
+- [main wiki](https://github.com/mottosso/be/wiki)
 - [[submit a new preset|submit]]
