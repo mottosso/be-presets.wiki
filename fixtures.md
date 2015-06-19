@@ -27,3 +27,5 @@ To include a fixture with your preset, simply add the top-most directory to your
     ]
 }
 ```
+
+And the fixture will be included whenever a new project using this preset is created.
