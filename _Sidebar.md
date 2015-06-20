@@ -6,4 +6,4 @@
 - [[create a preset]]
 - [[submit a preset]]
 - [[unverified presets]]
-- [[fixtures]]
+- [[skeleton]]
