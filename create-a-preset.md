@@ -26,5 +26,4 @@ Here are the supported files that may be part of any preset.
 - be.yaml: Per-project configuration for `be`
 - inventory.yaml: Full project inventory
 - templates.yaml: Templates for items in inventory
-- environment.yaml: Per-project environment variables
 ```
