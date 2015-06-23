@@ -13,7 +13,11 @@ In addition, all presets must contain a `package.json` with metadata about the p
 ```json
 {
     "schema_version" : "0.0.1",
-    "type" : "bepreset"
+    "type" : "bepreset",
+    "label": "My Nice Name",
+    "description": "A generic project configuration",
+    "thumbnail": "thumbnail.png",
+    "link": "https://github.com/mottosso/be-ad"
 }
 ```
 
