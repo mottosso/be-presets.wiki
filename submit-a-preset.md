@@ -78,3 +78,11 @@ $ be new mypreset
    ]
 }
 ```
+
+<br>
+<br>
+<br>
+
+### you're done
+
+Once your preset has been accepted into `be-presets`, the [online database](http://be.abstractfactory.io) is updated about once every half-hour. Once some time has passed, you and everyone be able to see and use it!
